@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakeside Estate | Property Shortlist</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <img src="images/logo.png" alt="Lakeside Estate Logo" class="brand-logo" />
+      <span class="brand-name" id="brandName">Lakeside Estate</span>
+    </div>
+    <button class="shortlist-btn" id="openShortlistBtn" type="button">
+      Shortlist (<span id="shortlistCount">0</span>)
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 id="heroTitle">Lakeside Estate Homes</h1>
+      <p id="heroSubtitle">Quality, eco-conscious homes in gated communities across Accra.</p>
+    </section>
+
+    <section class="filter-bar" id="filterBar" aria-label="Filter homes by category">
+      <button class="filter-btn active" type="button" data-category="All">All</button>
+      <button class="filter-btn" type="button" data-category="London Residence">London Residence</button>
+      <button class="filter-btn" type="button" data-category="Detached">Detached</button>
+    </section>
+
+    <section class="properties-grid" id="propertiesGrid"></section>
+  </main>
+
+  <aside class="shortlist-drawer" id="shortlistDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Selected Homes</h2>
+      <button class="close-btn" id="closeShortlistBtn" type="button" aria-label="Close shortlist">&times;</button>
+    </div>
+
+    <div class="shortlist-items" id="shortlistItems"></div>
+
+    <div class="drawer-footer">
+      <div class="total-row">
+        <span>Estimated Total</span>
+        <strong id="shortlistTotal">$0</strong>
+      </div>
+      <button class="submit-btn" id="submitInquiryBtn" type="button">Book Viewing / Inquire</button>
+      <p class="status-msg" id="statusMsg"></p>
+    </div>
+  </aside>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
